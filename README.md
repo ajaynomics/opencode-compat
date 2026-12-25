@@ -1,3 +1,5 @@
+No longer maintained.
+
 # OpenCode compatibility corpus
 
 This repository is the compatibility boundary between the fast-moving
